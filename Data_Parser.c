@@ -72,9 +72,10 @@ int field_key_value(char *field, char *key, char *value)
     }
     key[j] = '\0';
 
-    i++;    // skip ':'
     if (field[i] != ':')
     return 0;
+    i++;    // skip ':'
+
     j = 0;
 
     // Extract value
